@@ -87,7 +87,7 @@ Entre las principales entidades se encuentran:
 - Pagos
 - Movimientos
 
-## Autores
+## Autor
 
 - Kendall Salazar Chaves
 
